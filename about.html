@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — GreenPulse AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">GP</div>
+        GreenPulse AI
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="track.html">Track</a></li>
+        <li><a href="marketplace.html">Offsets</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-ghost btn-icon" aria-label="Toggle theme"><span class="theme-icon"></span></button>
+        <a href="dashboard.html" class="btn btn-primary btn-sm">Open App</a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container section">
+    <div style="max-width:720px;margin:0 auto">
+      <h1 class="mb-4">About GreenPulse AI</h1>
+      <p class="mb-4" style="font-size:1.1rem">GreenPulse AI is a demonstration platform showcasing modern web technologies applied to a real-world climate challenge: making carbon accounting accessible, actionable and trustworthy for individuals and organizations.</p>
+
+      <h2 class="mt-8 mb-3">Mission</h2>
+      <p class="mb-4">We believe accurate measurement is the foundation of effective climate action. By combining transparent data, AI-driven insights and carefully vetted offset projects, GreenPulse aims to close the gap between intention and impact.</p>
+
+      <h2 class="mt-8 mb-3">Technology</h2>
+      <p class="mb-4">This demo is built with pure modern web standards:</p>
+      <ul style="margin-left:1.5rem;margin-bottom:1.5rem;display:flex;flex-direction:column;gap:0.5rem">
+        <li>Semantic HTML5 + accessible navigation</li>
+        <li>CSS custom properties, modern layout (Grid/Flex), dark mode, container-friendly design</li>
+        <li>Vanilla JavaScript (ES modules style) for state, interactions, and simulated AI</li>
+        <li>Chart.js for data visualization</li>
+        <li>Local storage for demo persistence</li>
+        <li>Responsive design that works across devices</li>
+      </ul>
+      <p class="mb-4">In a production system the same UI patterns would sit on top of a robust backend (Next.js / Node, TypeScript, PostgreSQL, proper auth, emission-factor services, and real payment + registry integrations).</p>
+
+      <h2 class="mt-8 mb-3">Disclaimer</h2>
+      <p class="mb-4">Emission factors and AI recommendations in this demo are simplified for illustration. Real carbon accounting requires region-specific, regularly updated factors, rigorous activity data, and independent verification. Offset purchases here are simulated only.</p>
+
+      <h2 class="mt-8 mb-3">Get started</h2>
+      <p class="mb-6">Explore the dashboard, log sample activities, generate AI tips, and try the offset marketplace flow. Everything is interactive and works offline after first load (except external fonts/CDN).</p>
+
+      <div class="flex gap-3" style="flex-wrap:wrap">
+        <a href="dashboard.html" class="btn btn-primary">Go to Dashboard</a>
+        <a href="track.html" class="btn btn-outline">Log an Activity</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border:none;padding-top:0">
+        <span>© 2025 GreenPulse AI Demo</span>
+        <span>Built for educational & demonstration purposes</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

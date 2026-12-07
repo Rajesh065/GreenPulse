@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offset Marketplace — GreenPulse AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">GP</div>
+        GreenPulse AI
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="track.html">Track</a></li>
+        <li><a href="marketplace.html" class="active">Offsets</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-ghost btn-icon" aria-label="Toggle theme"><span class="theme-icon"></span></button>
+        <a href="dashboard.html" class="btn btn-secondary btn-sm">Dashboard</a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container section-sm">
+    <div class="mb-6">
+      <h1 style="font-size:1.75rem">Carbon Offset Marketplace</h1>
+      <p>Purchase verified, high-integrity carbon credits from projects around the world. All projects undergo due diligence for additionality, permanence and leakage.</p>
+    </div>
+
+    <div class="flex gap-3 mb-6" style="flex-wrap:wrap">
+      <button class="btn btn-secondary btn-sm">All Types</button>
+      <button class="btn btn-ghost btn-sm">REDD+</button>
+      <button class="btn btn-ghost btn-sm">Renewable Energy</button>
+      <button class="btn btn-ghost btn-sm">Blue Carbon</button>
+      <button class="btn btn-ghost btn-sm">Agriculture</button>
+      <button class="btn btn-ghost btn-sm">Community</button>
+    </div>
+
+    <div class="grid grid-3" id="offset-grid">
+      <!-- Filled by JS -->
+    </div>
+
+    <div class="card mt-8">
+      <div class="card-body">
+        <h3 class="mb-3">Why these projects?</h3>
+        <p class="mb-4">Every project listed has been screened for:</p>
+        <div class="grid grid-3">
+          <div>
+            <div class="font-semibold mb-1">✓ Additionality</div>
+            <p class="text-sm">Would not have happened without carbon finance.</p>
+          </div>
+          <div>
+            <div class="font-semibold mb-1">✓ Verification</div>
+            <p class="text-sm">Third-party audited under recognized standards (VCS, Gold Standard, etc.).</p>
+          </div>
+          <div>
+            <div class="font-semibold mb-1">✓ Co-benefits</div>
+            <p class="text-sm">Biodiversity, community livelihoods, or health improvements beyond carbon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Purchase Modal -->
+  <div class="modal-overlay" id="purchase-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Confirm Offset Purchase</h3>
+        <button class="btn btn-ghost btn-icon" data-close-modal="purchase-modal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <!-- Dynamic content -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-close-modal="purchase-modal">Cancel</button>
+        <button class="btn btn-primary" onclick="confirmPurchase()">Confirm Purchase</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenPulse AI — Carbon Intelligence Platform</title>
+  <meta name="description" content="AI-powered carbon footprint tracking, reduction insights, and verified offset marketplace for individuals and organizations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">GP</div>
+        GreenPulse AI
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="track.html">Track</a></li>
+        <li><a href="marketplace.html">Offsets</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-ghost btn-icon" aria-label="Toggle theme">
+          <span class="theme-icon"></span>
+        </button>
+        <a href="dashboard.html" class="btn btn-primary btn-sm">Open App</a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span>✨</span> AI-Powered · Verified · Real-time
+        </div>
+        <h1>Measure, Reduce & Offset Your Carbon Footprint with AI</h1>
+        <p>GreenPulse AI gives individuals and teams precise carbon intelligence, actionable reduction plans, and access to high-quality verified offset projects — all in one modern platform.</p>
+        <div class="hero-cta">
+          <a href="dashboard.html" class="btn btn-primary btn-lg">Start Tracking Free</a>
+          <a href="marketplace.html" class="btn btn-outline btn-lg">Explore Offsets</a>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">2.4M+</div>
+          <div class="stat-label">Tons Tracked</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">180k</div>
+          <div class="stat-label">Active Users</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">94%</div>
+          <div class="stat-label">AI Accuracy</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">48</div>
+          <div class="stat-label">Verified Projects</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-8">
+        <h2>Everything you need for climate action</h2>
+        <p class="mt-2" style="max-width:560px;margin-left:auto;margin-right:auto">From automatic activity detection to AI recommendations and marketplace integration — built for real-world impact.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Intelligent Tracking</h3>
+          <p>Log transport, energy, food, travel and more. Connect smart meters, bank transactions or enter manually. AI estimates emissions with high confidence.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Reduction Coach</h3>
+          <p>Personalized recommendations based on your actual data, local climate, and peer benchmarks. Prioritized by impact and feasibility.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌍</div>
+          <h3>Verified Offsets</h3>
+          <p>Purchase high-quality carbon credits from REDD+, renewable energy, blue carbon and community projects. Full transparency and retirement certificates.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📈</div>
+          <h3>Live Dashboards</h3>
+          <p>Beautiful real-time charts, goal progress, category breakdowns and trend analysis. Export reports for ESG or personal use.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏢</div>
+          <h3>Team & Enterprise</h3>
+          <p>Invite colleagues, set departmental budgets, aggregate Scope 1-3 insights and generate audit-ready reports.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Privacy First</h3>
+          <p>Your data stays yours. Optional local processing, strong encryption, and no sale of personal information. GDPR & CCPA ready.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section" style="background:var(--bg-secondary)">
+    <div class="container">
+      <div class="text-center mb-8">
+        <h2>How GreenPulse works</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="text-center">
+          <div style="width:3.5rem;height:3.5rem;border-radius:50%;background:var(--accent);color:white;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.25rem;margin:0 auto 1rem">1</div>
+          <h3 class="mb-2">Connect & Log</h3>
+          <p>Link accounts or manually log daily activities. Our models convert them into precise CO₂e estimates.</p>
+        </div>
+        <div class="text-center">
+          <div style="width:3.5rem;height:3.5rem;border-radius:50%;background:var(--accent);color:white;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.25rem;margin:0 auto 1rem">2</div>
+          <h3 class="mb-2">Get AI Insights</h3>
+          <p>Receive prioritized reduction actions, forecasts, and comparisons against similar lifestyles or companies.</p>
+        </div>
+        <div class="text-center">
+          <div style="width:3.5rem;height:3.5rem;border-radius:50%;background:var(--accent);color:white;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.25rem;margin:0 auto 1rem">3</div>
+          <h3 class="mb-2">Reduce & Offset</h3>
+          <p>Act on recommendations and neutralize remaining emissions through carefully vetted projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container text-center">
+      <h2 class="mb-4">Ready to take climate action?</h2>
+      <p class="mb-6" style="max-width:480px;margin-left:auto;margin-right:auto">Join thousands of individuals and teams already measuring and reducing their impact with GreenPulse AI.</p>
+      <a href="dashboard.html" class="btn btn-primary btn-lg">Launch Dashboard</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo mb-4">
+            <div class="logo-icon">GP</div>
+            GreenPulse AI
+          </div>
+          <p class="text-sm" style="max-width:280px">AI-powered carbon intelligence for a net-zero future. Track, reduce, and offset with confidence.</p>
+        </div>
+        <div>
+          <h4 class="mb-3">Product</h4>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:0.5rem">
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="track.html">Tracking</a></li>
+            <li><a href="marketplace.html">Offset Marketplace</a></li>
+            <li><a href="insights.html">AI Insights</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="mb-3">Company</h4>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:0.5rem">
+            <li><a href="about.html">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="mb-3">Legal</h4>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:0.5rem">
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 GreenPulse AI. Built for real-world climate impact.</span>
+        <span>Made with ♻️ for the planet</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

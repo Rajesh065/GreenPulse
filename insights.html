@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Insights — GreenPulse AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">GP</div>
+        GreenPulse AI
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="track.html">Track</a></li>
+        <li><a href="marketplace.html">Offsets</a></li>
+        <li><a href="insights.html" class="active">Insights</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-ghost btn-icon" aria-label="Toggle theme"><span class="theme-icon"></span></button>
+        <a href="dashboard.html" class="btn btn-secondary btn-sm">Dashboard</a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container section-sm">
+    <div class="mb-6">
+      <h1 style="font-size:1.75rem">AI Insights & Recommendations</h1>
+      <p>Personalized analysis powered by your activity data, regional emission factors, and continuous learning models.</p>
+    </div>
+
+    <!-- Goal progress -->
+    <div class="card mb-6">
+      <div class="card-body">
+        <div class="flex justify-between items-center mb-3">
+          <h3>Annual Carbon Goal</h3>
+          <span class="badge badge-warning" id="goal-progress-text">Loading...</span>
+        </div>
+        <div class="progress" style="height:0.75rem">
+          <div class="progress-bar" id="goal-progress" style="width:0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main recommendation -->
+    <div id="ai-recommendation" class="ai-card mb-6">
+      <!-- Filled by JS -->
+    </div>
+
+    <!-- Tip of the moment -->
+    <div class="card mb-6">
+      <div class="card-header">
+        <span class="card-title">Latest AI Tip</span>
+        <button class="btn btn-ghost btn-sm" data-action="refresh-insight">Generate New</button>
+      </div>
+      <div class="card-body">
+        <p id="ai-tip" style="font-size:1.05rem;line-height:1.7">Loading...</p>
+      </div>
+    </div>
+
+    <!-- Actionable list -->
+    <h2 class="mb-4" style="font-size:1.35rem">Priority Actions</h2>
+    <div class="grid grid-2 mb-6">
+      <div class="card">
+        <div class="card-body">
+          <div class="flex items-center gap-3 mb-3">
+            <div style="width:2.5rem;height:2.5rem;border-radius:0.5rem;background:var(--accent-light);display:flex;align-items:center;justify-content:center">🚗</div>
+            <div>
+              <div class="font-semibold">Optimize Commute</div>
+              <div class="text-sm" style="color:var(--text-muted)">High impact · Medium effort</div>
+            </div>
+          </div>
+          <p class="text-sm mb-3">Replace 2 car days/week with public transport or bike. Estimated annual saving: 280–340 kg CO₂e.</p>
+          <button class="btn btn-outline btn-sm" onclick="showToast('Action added to your plan','success')">Add to Plan</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <div class="flex items-center gap-3 mb-3">
+            <div style="width:2.5rem;height:2.5rem;border-radius:0.5rem;background:var(--accent-light);display:flex;align-items:center;justify-content:center">⚡</div>
+            <div>
+              <div class="font-semibold">Shift Peak Energy Use</div>
+              <div class="text-sm" style="color:var(--text-muted)">Medium impact · Low effort</div>
+            </div>
+          </div>
+          <p class="text-sm mb-3">Move laundry and dishwasher to off-peak hours. Potential saving: 60–90 kg CO₂e/year depending on your grid.</p>
+          <button class="btn btn-outline btn-sm" onclick="showToast('Action added to your plan','success')">Add to Plan</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <div class="flex items-center gap-3 mb-3">
+            <div style="width:2.5rem;height:2.5rem;border-radius:0.5rem;background:var(--accent-light);display:flex;align-items:center;justify-content:center">🥗</div>
+            <div>
+              <div class="font-semibold">Plant-Rich Meals</div>
+              <div class="text-sm" style="color:var(--text-muted)">High impact · Medium effort</div>
+            </div>
+          </div>
+          <p class="text-sm mb-3">Aim for 4 plant-based dinners per week. Average reduction: 200+ kg CO₂e annually for a typical diet.</p>
+          <button class="btn btn-outline btn-sm" onclick="showToast('Action added to your plan','success')">Add to Plan</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <div class="flex items-center gap-3 mb-3">
+            <div style="width:2.5rem;height:2.5rem;border-radius:0.5rem;background:var(--accent-light);display:flex;align-items:center;justify-content:center">🌍</div>
+            <div>
+              <div class="font-semibold">Neutralize Remainder</div>
+              <div class="text-sm" style="color:var(--text-muted)">Immediate · Low effort</div>
+            </div>
+          </div>
+          <p class="text-sm mb-3">Offset the remaining ~1,500 kg via verified projects. Cost estimate at current rates: $18–30.</p>
+          <a href="marketplace.html" class="btn btn-outline btn-sm">Browse Offsets</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-body">
+        <h3 class="mb-2">How the AI works</h3>
+        <p class="text-sm">GreenPulse uses a combination of activity data, regional emission factors (from sources such as IPCC, national inventories and LCA databases), and statistical models trained on anonymized peer patterns. Recommendations are ranked by estimated CO₂e reduction potential and practical feasibility for your profile. This is a demonstration; production systems continuously retrain and incorporate the latest science.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
